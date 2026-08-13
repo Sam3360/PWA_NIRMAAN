@@ -14,5 +14,5 @@ export default defineConfig({
   },
   plugins: [react()],
   // Set base URL for GitHub Pages deployment
-  base: '/RoadInspector_Final_PWA/',
+  base: '/PWA_NIRMAAN/',
 })
